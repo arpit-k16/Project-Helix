@@ -1,0 +1,1 @@
+# scenario-lab Directory\n\nPlaceholder for frontend/features/scenario-lab directory.

@@ -1,0 +1,1 @@
+# lib Directory\n\nPlaceholder for frontend/lib directory.

@@ -1,0 +1,1 @@
+# screenshots Directory\n\nPlaceholder for assets/screenshots directory.

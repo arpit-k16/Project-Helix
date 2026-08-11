@@ -1,0 +1,1 @@
+# hooks Directory\n\nPlaceholder for frontend/hooks directory.

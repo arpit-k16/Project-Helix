@@ -1,0 +1,1 @@
+# styles Directory\n\nPlaceholder for frontend/styles directory.

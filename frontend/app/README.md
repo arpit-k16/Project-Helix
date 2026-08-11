@@ -1,0 +1,1 @@
+# app Directory\n\nPlaceholder for frontend/app directory.

@@ -1,0 +1,1 @@
+# schemas Directory\n\nPlaceholder for backend/app/schemas directory.

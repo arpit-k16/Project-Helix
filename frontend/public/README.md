@@ -1,0 +1,1 @@
+# public Directory\n\nPlaceholder for frontend/public directory.

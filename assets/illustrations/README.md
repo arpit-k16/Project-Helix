@@ -1,0 +1,1 @@
+# illustrations Directory\n\nPlaceholder for assets/illustrations directory.

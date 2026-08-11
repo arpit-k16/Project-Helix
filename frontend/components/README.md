@@ -1,0 +1,1 @@
+# components Directory\n\nPlaceholder for frontend/components directory.

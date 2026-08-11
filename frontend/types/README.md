@@ -1,0 +1,1 @@
+# types Directory\n\nPlaceholder for frontend/types directory.

@@ -1,0 +1,1 @@
+# core Directory\n\nPlaceholder for backend/app/core directory.
